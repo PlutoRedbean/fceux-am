@@ -1,3 +1,4 @@
+include $(MUNDUS_HOME)/common.mk
 NAME = fceux
 
 ROM_PATH  = ./nes
